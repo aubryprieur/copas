@@ -1,4 +1,4 @@
-https://copas.coop/team/said-bechrouri.html
+https://copas.coop/team/dalila-bahmed.html
 https://copas.coop/mentions-legales.html
 https://copas.coop/sitemap.txt
 https://copas.coop/CNAME
@@ -13,6 +13,7 @@ https://copas.coop/metiers/accompagnement.html
 https://copas.coop/metiers/evaluation.html
 https://copas.coop/metiers/enquete-etude.html
 https://copas.coop/metiers/animation-interventions-publiques.html
+https://copas.coop/terrains/politique-de-la-ville.html
 https://copas.coop/terrains/dev-social-politique-ville.html
 https://copas.coop/terrains/action-sociale-medico-sociale.html
 https://copas.coop/terrains/lutte-discriminations-inegalites.html
@@ -23,11 +24,12 @@ https://copas.coop/terrains/demarches-participatives.html
 https://copas.coop/terrains/analyse-besoins-sociaux.html
 https://copas.coop/sitemap.xml
 https://copas.coop/404.html
+https://copas.coop/team/said-bechrouri.html
 https://copas.coop/
-https://copas.coop/team/dalila-bahmed.html
 https://copas.coop/team/samuel-thyrion.html
 https://copas.coop/team/aubry-prieur.html
 https://copas.coop/documents/formations/COPAS_Plaquette_Formation_Evaluation_HAS.pdf
+https://copas.coop/documents/politique-ville/COPAS_Plaquette_Politique_Ville.pdf
 https://copas.coop/documents/abs/COPAS_Plaquette_ABS.pdf
 https://copas.coop/merci.html
 https://copas.coop/about.html
