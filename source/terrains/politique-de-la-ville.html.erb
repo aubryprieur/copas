@@ -1,0 +1,131 @@
+---
+title: COPAS - Politique de la ville
+---
+<%= partial "layouts/navbar2" %>
+<div class="ground">
+  <div class="container">
+    <div class="ground-content">
+      <h1>
+        POLITIQUE DE LA VILLE : PRÉPAREZ VOS PROCHAINES ÉCHÉANCES
+      </h1>
+      <p>
+        Les <strong>contrats d'engagements Quartiers 2030</strong> entrent dans leur troisième année, et de nombreux dispositifs associés (<strong>Cité éducative, programme de réussite éducative</strong>, etc.) sont appelés à être renouvelés. <strong>2026-2027 est un moment charnière.</strong>
+      </p>
+      <p>
+        C'est le moment de <strong>dresser les bilans</strong>, de faire le point sur vos engagements contractuels, de vous organiser pour <strong>répondre aux obligations d'évaluation</strong> et de <strong>vous projeter sur les trois prochaines années</strong>. Exigeantes, ces démarches demandent du temps, de la disponibilité et souvent l'appui d'un prestataire fiable, engagé à vos côtés et capable de proposer des interventions sur mesure.
+      </p>
+
+      <p class="mt-4">
+        <a href="/documents/politique-ville/COPAS_Plaquette_Politique_Ville.pdf" target="_blank" class="plaquette"><i class="fa fa-download"></i>&nbsp;&nbsp;<strong>Télécharger la plaquette Politique de la ville</strong></a>
+      </p>
+
+      <details class="mt-4 offre-details">
+        <summary>
+          <div class="clk"><i class="fas fa-chevron-right"></i> Une offre de services à la carte</div>
+        </summary>
+        <section>
+          <ol class="list-decimal ml-6 space-y-4">
+            <li>
+              <strong>Séminaire</strong>
+              <ul class="list-disc ml-6 mt-2">
+                <li>Une journée entre pilotes (délégués du préfet, directions de la cohésion sociale de la ville ou de l'EPCI, etc.) et/ou entre élus</li>
+                <li>Faire le point sur les enjeux, ajuster la stratégie et redéfinir les priorités</li>
+                <li>Définir les besoins d'ingénierie et d'accompagnement</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Évaluation</strong>
+              <ul class="list-disc ml-6 mt-2">
+                <li>Un accompagnement pas à pas : élaboration du protocole, recueil et analyse des données</li>
+                <li>Animation du comité de pilotage, implication des partenaires et des habitants</li>
+                <li>Rédaction du rapport et de supports lisibles et accessibles</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Formation-action</strong>
+              <ul class="list-disc ml-6 mt-2">
+                <li>Des allers-retours entre apports de contenus et expérimentation sur le terrain</li>
+                <li>Acquérir une méthode et des outils pour évaluer votre contrat de ville et/ou vos dispositifs</li>
+                <li>Voir aussi notre formation <%= link_to "Réécriture de son contrat de ville", "/metiers/formations/reecriture-de-son-contrat-de-ville.html" %></li>
+              </ul>
+            </li>
+            <li>
+              <strong>Conseil-accompagnement</strong>
+              <ul class="list-disc ml-6 mt-2">
+                <li>Des interventions ponctuelles sur des besoins ciblés : diagnostics de quartiers</li>
+                <li>État des lieux et amélioration des dispositifs de participation des habitants</li>
+                <li>Études de préfiguration (espace de vie sociale, PRE, etc.)</li>
+                <li>Appui aux revues de projet des cités éducatives, aide à l'élaboration des projets de service</li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+      </details>
+
+      <details class="mt-4 offre-details">
+        <summary>
+          <div class="clk"><i class="fas fa-chevron-right"></i> Nos atouts</div>
+        </summary>
+        <section>
+          <ul class="list-disc ml-6">
+            <li>Une <strong>coopérative d'utilité sociale</strong> sur le terrain des politiques sociales</li>
+            <li>Une <strong>expertise consolidée en politique de la ville</strong>, partout en France, <strong>depuis 2004</strong></li>
+            <li>Des <strong>compétences diversifiées</strong> : diagnostics, écriture de contrats de ville, études de préfiguration, création et animation de dispositifs de participation des habitants, etc.</li>
+            <li>Des interventions auprès de <strong>différents acteurs</strong> : collectivités, agences et services de l'État, bailleurs sociaux, centres de ressources, associations et porteurs de projet</li>
+          </ul>
+        </section>
+      </details>
+
+      <details class="mt-4 offre-details">
+        <summary>
+          <div class="clk"><i class="fas fa-chevron-right"></i> Quelques références</div>
+        </summary>
+        <section>
+          <ul class="list-disc ml-6">
+            <li><strong>Contrats de ville et contrats d'engagements Quartiers 2030 (évaluation et élaboration) :</strong> Métropole Européenne de Lille ; CA de Lens-Liévin ; Grand Soissons Agglomération ; Ville de Montereau ; CA de la Porte du Hainaut ; Ville de Nanterre ; Ville de Calais</li>
+            <li><strong>Cités éducatives (AMO, évaluation, labellisation) :</strong> Roubaix ; Calais ; Vigneux-sur-Seine ; Gennevilliers ; Saint-Ouen ; Noisiel-Torcy ; Nanterre ; Tourcoing</li>
+            <li><strong>Programmes de réussite éducative (évaluation, préfiguration) :</strong> Lens ; Libercourt ; Mazingarbe ; Évin-Malmaison ; Saint-Laurent-Blangy ; CA du Pays de Saint-Omer ; Paris</li>
+          </ul>
+        </section>
+      </details>
+
+      <div class="mt-8 text-center">
+        <p class="mb-6"><strong>Préparez dès maintenant vos prochaines échéances.</strong><br>Nous vous proposons un premier entretien pour préciser vos besoins et vous apporter des conseils personnalisés.</p>
+        <button onclick="location.href='/contact.html'" type="button" class="banner-btn">Faire une demande d'accompagnement</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+$(document).ready(function() {
+    $('details summary').click(function() {
+        const details = $(this).parent('details');
+        const icon = $(this).find('.clk i');
+        setTimeout(() => {
+            if (details.prop('open')) {
+                icon.removeClass('fa-chevron-right').addClass('fa-chevron-down');
+            } else {
+                icon.removeClass('fa-chevron-down').addClass('fa-chevron-right');
+            }
+        }, 0);
+    });
+
+    $('details').on('toggle', function() {
+        $(this).toggleClass('active');
+    });
+
+    if(window.location.hash) {
+        const targetDetails = $(window.location.hash);
+        if(targetDetails.length) {
+            targetDetails.prop('open', true);
+            targetDetails.find('.clk i')
+                .removeClass('fa-chevron-right')
+                .addClass('fa-chevron-down');
+            $('html, body').animate({
+                scrollTop: targetDetails.offset().top - 100
+            }, 500);
+        }
+    }
+});
+</script>

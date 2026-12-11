@@ -1,10 +1,15 @@
-# Cartes "actualités de l'offre" du bandeau d'accueil (4 maximum conseillé)
+# Cartes "actualités de l'offre" du bandeau d'accueil (5 maximum conseillé)
 # external: true ouvre le lien dans un nouvel onglet
 - tag: "Développement social"
   title: "Analyse des besoins sociaux"
   text: "L'année de l'ABS pour les CCAS et CIAS : donnez un cap à votre politique sociale."
   icon: "fa-solid fa-compass"
   link: "/terrains/analyse-besoins-sociaux.html"
+- tag: "Politique de la ville"
+  title: "Contrats Quartiers 2030"
+  text: "Bilans, évaluation, renouvellement des dispositifs : préparez vos prochaines échéances."
+  icon: "fa-solid fa-city"
+  link: "/terrains/politique-de-la-ville.html"
 - tag: "Petite enfance"
   title: "Service public de la petite enfance"
   text: "Structurer votre nouvelle compétence grâce à un diagnostic fondé sur notre référentiel de 59 critères."
