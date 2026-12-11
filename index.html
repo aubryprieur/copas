@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" />
 
     <!-- Votre CSS personnalisé -->
-    <link href="stylesheets/application-f615862a.css" rel="stylesheet" />
+    <link href="stylesheets/application-803e3c5c.css" rel="stylesheet" />
 
     <link href="images/favicon-6d3a5c64.png" rel="icon" type="image/png" />
 
@@ -55,14 +55,74 @@
 
 <!-- banner -->
 <div class="banner" id="section-home">
-  <div class="banner-content">
-    <h1>Conseil en pratiques <div id="slogan2">& analyses sociales</div></h1>
-    <div class="banner-introduction">
-      <p class="banner-slogan">COPAS vous accompagne des <span id="slogan__1">idées aux projets</span>, de la <span id="slogan__2">compréhension à l'action</span>, de l'<span id="slogan__3">appréciation au changement</span>, du <span id="slogan__4">dialogue à la décision</span>.</p>
-    </div>
-    <button onclick="location.href='/contact.html'" type="button" class="banner-btn">Commençons un nouveau projet ensemble</button>
-  </div>
+  <div class="container banner-content">
+    <div class="banner-grid">
 
+      <div class="banner-main">
+        <p class="banner-eyebrow">Coopérative de conseil</p>
+        <h1 class="banner-title">
+          <span class="banner-line">Conseil en pratiques</span>
+          <span class="banner-line banner-line--mark"><span class="banner-mark">&amp; analyses sociales</span></span>
+        </h1>
+        <div class="banner-introduction">
+          <p class="banner-slogan">COPAS vous accompagne des <span class="hl">idées aux projets</span>, de la <span class="hl">compréhension à l'action</span>, de l'<span class="hl">appréciation au changement</span>, du <span class="hl">dialogue à la décision</span>.</p>
+        </div>
+        <button onclick="location.href='/contact.html'" type="button" class="banner-btn">Commençons un nouveau projet ensemble</button>
+      </div>
+
+      <!-- À la une : data/highlights.yml -->
+      <aside class="banner-news">
+        <p class="banner-news__label">À la une</p>
+        <ul class="banner-news__list">
+            <li>
+              <a class="banner-news__item" href="/terrains/analyse-besoins-sociaux.html">
+                <span class="banner-news__num">01</span>
+                <span class="banner-news__body">
+                  <span class="banner-news__tag">Développement social</span>
+                  <span class="banner-news__title">Analyse des besoins sociaux</span>
+                  <span class="banner-news__text">L'année de l'ABS pour les CCAS et CIAS : donnez un cap à votre politique sociale.</span>
+                </span>
+                <i class="fa-solid fa-arrow-right banner-news__arrow" aria-hidden="true"></i>
+              </a>
+            </li>
+            <li>
+              <a class="banner-news__item" href="/terrains/service-public-petite-enfance.html">
+                <span class="banner-news__num">02</span>
+                <span class="banner-news__body">
+                  <span class="banner-news__tag">Petite enfance</span>
+                  <span class="banner-news__title">Service public de la petite enfance</span>
+                  <span class="banner-news__text">Structurer votre nouvelle compétence grâce à un diagnostic fondé sur notre référentiel de 59 critères.</span>
+                </span>
+                <i class="fa-solid fa-arrow-right banner-news__arrow" aria-hidden="true"></i>
+              </a>
+            </li>
+            <li>
+              <a class="banner-news__item" href="/metiers/formations/evaluation-has.html">
+                <span class="banner-news__num">03</span>
+                <span class="banner-news__body">
+                  <span class="banner-news__tag">ESSMS</span>
+                  <span class="banner-news__title">Évaluation HAS</span>
+                  <span class="banner-news__text">Une formation pour préparer vos équipes à l'évaluation de la qualité HAS.</span>
+                </span>
+                <i class="fa-solid fa-arrow-right banner-news__arrow" aria-hidden="true"></i>
+              </a>
+            </li>
+            <li>
+              <a class="banner-news__item" href="https://data.copas.coop/" target="_blank" rel="noopener">
+                <span class="banner-news__num">04</span>
+                <span class="banner-news__body">
+                  <span class="banner-news__tag">Outil</span>
+                  <span class="banner-news__title">Copas data</span>
+                  <span class="banner-news__text">L'observatoire social de toutes les communes de France.</span>
+                </span>
+                <i class="fa-solid fa-arrow-right banner-news__arrow" aria-hidden="true"></i>
+              </a>
+            </li>
+        </ul>
+      </aside>
+
+    </div>
+  </div>
 </div>
 <!-- end banner -->
 
@@ -349,6 +409,6 @@
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
 
     <!-- Votre JS personnalisé -->
-    <script src="javascripts/application-79eec17d.js"></script>
+    <script src="javascripts/application-93f46595.js"></script>
   </body>
 </html>
