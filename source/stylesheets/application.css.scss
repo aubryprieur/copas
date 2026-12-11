@@ -1586,3 +1586,33 @@ body, .navbar, .navbar a, p, span, div {
     .fi-hero { margin-top: 110px; padding: 30px 18px; h1 { font-size: 24px; } }
   }
 }
+
+/* ===== RÉFÉRENTIEL SPPE ===== */
+.referentiel-table {
+  margin-top: 15px;
+  font-size: 15px;
+}
+.referentiel-table thead th {
+  background-color: #FFCF00;
+  color: #333;
+}
+.referentiel-table .referentiel-bloc td {
+  background-color: #f7f7f7;
+}
+
+/* ===== BLOCS DÉPLIABLES (PAGES OFFRES SPPE, ABS ET PAGES FORMATIONS) ===== */
+.offre-details summary {
+  padding: .7em 1.2em;
+}
+.offre-details summary .clk {
+  font-size: 17px;
+  font-weight: bold;
+  color: #555;
+}
+.offre-details summary .clk i {
+  color: #E67E22;
+  margin-right: 8px;
+}
+.offre-details summary:hover .clk {
+  color: #333;
+}
