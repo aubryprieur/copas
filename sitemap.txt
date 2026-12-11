@@ -1,7 +1,10 @@
-https://copas.coop/team/dalila-bahmed.html
+https://copas.coop/404.html
 https://copas.coop/mentions-legales.html
 https://copas.coop/sitemap.txt
 https://copas.coop/CNAME
+https://copas.coop/merci.html
+https://copas.coop/about.html
+https://copas.coop/stylesheets/pages/mentions-legales
 https://copas.coop/contact.html
 https://copas.coop/metiers/formations/lutte-contre-les-discriminations.html
 https://copas.coop/metiers/formations/informations.html
@@ -23,15 +26,12 @@ https://copas.coop/terrains/politique-educative.html
 https://copas.coop/terrains/demarches-participatives.html
 https://copas.coop/terrains/analyse-besoins-sociaux.html
 https://copas.coop/sitemap.xml
-https://copas.coop/404.html
-https://copas.coop/team/said-bechrouri.html
 https://copas.coop/
+https://copas.coop/team/said-bechrouri.html
+https://copas.coop/team/dalila-bahmed.html
 https://copas.coop/team/samuel-thyrion.html
 https://copas.coop/team/aubry-prieur.html
 https://copas.coop/documents/formations/COPAS_Plaquette_Formation_Evaluation_HAS.pdf
 https://copas.coop/documents/politique-ville/COPAS_Plaquette_Politique_Ville.pdf
 https://copas.coop/documents/abs/COPAS_Plaquette_ABS.pdf
-https://copas.coop/merci.html
-https://copas.coop/about.html
-https://copas.coop/stylesheets/pages/mentions-legales
 
