@@ -218,12 +218,16 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .banner-news__tag {
+  align-self: flex-start;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
-  color: #E67E22;
-  transition: color .2s ease;
+  color: #1A1A1A;
+  background: #FFCF00;
+  padding: 2px 7px 2px 9px;
+  border-radius: 9px 0 0 0; /* même coin arrondi que le bouton, en écho au logo */
+  transition: color .2s ease, background .2s ease;
 }
 
 .banner-news__title {
@@ -245,8 +249,14 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .banner-news__item:hover .banner-news__num,
-.banner-news__item:hover .banner-news__tag,
 .banner-news__item:hover .banner-news__arrow { color: #1A1A1A; }
+
+/* au survol, la ligne devient jaune : l'étiquette s'inverse */
+.banner-news__item:hover .banner-news__tag,
+.banner-news__item:focus .banner-news__tag {
+  background: #1A1A1A;
+  color: #FFCF00;
+}
 .banner-news__item:hover .banner-news__arrow { transform: translateX(4px); }
 
 /* --- Animations --- */
