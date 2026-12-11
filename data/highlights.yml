@@ -1,0 +1,23 @@
+# Cartes "actualités de l'offre" du bandeau d'accueil (4 maximum conseillé)
+# external: true ouvre le lien dans un nouvel onglet
+- tag: "Développement social"
+  title: "Analyse des besoins sociaux"
+  text: "L'année de l'ABS pour les CCAS et CIAS : donnez un cap à votre politique sociale."
+  icon: "fa-solid fa-compass"
+  link: "/terrains/analyse-besoins-sociaux.html"
+- tag: "Petite enfance"
+  title: "Service public de la petite enfance"
+  text: "Structurer votre nouvelle compétence grâce à un diagnostic fondé sur notre référentiel de 59 critères."
+  icon: "fa-solid fa-child-reaching"
+  link: "/terrains/service-public-petite-enfance.html"
+- tag: "ESSMS"
+  title: "Évaluation HAS"
+  text: "Une formation pour préparer vos équipes à l'évaluation de la qualité HAS."
+  icon: "fa-solid fa-clipboard-check"
+  link: "/metiers/formations/evaluation-has.html"
+- tag: "Outil"
+  title: "Copas data"
+  text: "L'observatoire social de toutes les communes de France."
+  icon: "fa-solid fa-chart-column"
+  link: "https://data.copas.coop/"
+  external: true

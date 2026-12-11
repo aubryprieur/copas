@@ -1,12 +1,41 @@
 <!-- banner -->
 <div class="banner" id="section-home">
-  <div class="banner-content">
-    <h1>Conseil en pratiques <div id="slogan2">& analyses sociales</div></h1>
-    <div class="banner-introduction">
-      <p class="banner-slogan">COPAS vous accompagne des <span id="slogan__1">idées aux projets</span>, de la <span id="slogan__2">compréhension à l'action</span>, de l'<span id="slogan__3">appréciation au changement</span>, du <span id="slogan__4">dialogue à la décision</span>.</p>
-    </div>
-    <button onclick="location.href='/contact.html'" type="button" class="banner-btn">Commençons un nouveau projet ensemble</button>
-  </div>
+  <div class="container banner-content">
+    <div class="banner-grid">
 
+      <div class="banner-main">
+        <p class="banner-eyebrow">Coopérative de conseil</p>
+        <h1 class="banner-title">
+          <span class="banner-line">Conseil en pratiques</span>
+          <span class="banner-line banner-line--mark"><span class="banner-mark">&amp; analyses sociales</span></span>
+        </h1>
+        <div class="banner-introduction">
+          <p class="banner-slogan">COPAS vous accompagne des <span class="hl">idées aux projets</span>, de la <span class="hl">compréhension à l'action</span>, de l'<span class="hl">appréciation au changement</span>, du <span class="hl">dialogue à la décision</span>.</p>
+        </div>
+        <button onclick="location.href='/contact.html'" type="button" class="banner-btn">Commençons un nouveau projet ensemble</button>
+      </div>
+
+      <!-- À la une : data/highlights.yml -->
+      <aside class="banner-news">
+        <p class="banner-news__label">À la une</p>
+        <ul class="banner-news__list">
+          <% data.highlights.each_with_index do |h, i| %>
+            <li>
+              <a class="banner-news__item" href="<%= h.link %>"<% if h.external %> target="_blank" rel="noopener"<% end %>>
+                <span class="banner-news__num"><%= format('%02d', i + 1) %></span>
+                <span class="banner-news__body">
+                  <span class="banner-news__tag"><%= h.tag %></span>
+                  <span class="banner-news__title"><%= h.title %></span>
+                  <span class="banner-news__text"><%= h.text %></span>
+                </span>
+                <i class="fa-solid fa-arrow-right banner-news__arrow" aria-hidden="true"></i>
+              </a>
+            </li>
+          <% end %>
+        </ul>
+      </aside>
+
+    </div>
+  </div>
 </div>
 <!-- end banner -->
