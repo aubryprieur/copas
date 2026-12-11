@@ -363,6 +363,14 @@ animation:
   description: ""
 
 numerique:
+- picture: "/images/references/logo-eurometropole.svg"
+  client: "Agence Eurométropole"
+  title: "Consultation transfrontalière des habitants sur les îlots et méandres de la Lys : 12 communes, près de 160 000 habitants"
+  description: "Analyse îlot par îlot des 206 contributions déposées en ligne (français et néerlandais) sur 16 îlots, dans 9 communes françaises et 3 communes belges riveraines de la Lys"
+- picture: "/images/references/logo-copas-data.png"
+  client: "Copas data"
+  title: "Observatoire social de territoire pour toutes les communes et intercommunalités de France"
+  description: "Plus de 160 indicateurs, 19 thématiques, cartes par quartier"
 - picture: "https://res.cloudinary.com/copas/image/upload/v1587228194/Logos%20clients/copas.jpg"
   client: "COPAS"
   title: "Plateforme de visioconférence JITSI"

@@ -1844,3 +1844,37 @@ body, .navbar, .navbar a, p, span, div {
   opacity: 1;
   transform: none;
 }
+
+/* ===== PAGE DÉVELOPPEMENT NUMÉRIQUE : accès directs aux sections ===== */
+.num-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin: 25px 0 10px;
+}
+
+.num-nav-btn {
+  display: inline-block;
+  padding: 13px 22px;
+  background: #FFCF00;
+  color: #1A1A1A !important;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none !important;
+  border: 2px solid #FFCF00;
+  border-radius: 22px 0 0 0; /* coin arrondi en écho au logo */
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.num-nav-btn:hover,
+.num-nav-btn:focus {
+  background: #1A1A1A;
+  border-color: #1A1A1A;
+  color: #FFCF00 !important;
+}
+
+.num-nav-btn--ghost {
+  background: transparent;
+  border-color: #1A1A1A;
+}

@@ -24,5 +24,4 @@
   title: "Copas data"
   text: "L'observatoire social de toutes les communes de France."
   icon: "fa-solid fa-chart-column"
-  link: "https://data.copas.coop/"
-  external: true
+  link: "/metiers/developpement-numerique.html#observatoire"

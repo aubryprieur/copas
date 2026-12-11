@@ -55,7 +55,9 @@ $(document).ready(function(){
 
   // Smooth scrolling
   $("a").on('click', function(event) {
-    if (this.hash !== "") {
+    // uniquement pour les ancres de la page en cours (sinon on laisse le navigateur changer de page)
+    var samePage = this.pathname.replace(/\/$/, '') === window.location.pathname.replace(/\/$/, '');
+    if (this.hash !== "" && samePage && $(this.hash).length) {
       event.preventDefault();
       var hash = this.hash;
 
