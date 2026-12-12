@@ -18,7 +18,7 @@ page '/*.txt', layout: false
 page '/404.html', directory_index: false
 
 # Configuration du site
-set :site_url, "https://copas.coop"
+set :site_url, "https://www.copas.coop"
 
 # Build
 configure :build do
@@ -37,5 +37,13 @@ activate :deploy do |deploy|
 end
 
 # Sitemap
-config[:host] = "https://copas.coop"
-config[:ignore_sitemap_regex] = /\.(css|js|eot|svg|woff|ttf|png|jpg|jpeg|gif|keep)$/
+# Adresse publique du site : avec « www », car copas.coop redirige vers www.copas.coop (GitHub Pages).
+config[:host] = "https://www.copas.coop"
+# Exclus du sitemap : fichiers techniques (styles, scripts, images, polices, .txt, .xml, CNAME),
+# page d'erreur 404 et page de remerciement du formulaire de contact.
+config[:ignore_sitemap_regex] = %r{
+  \A/(?:stylesheets|javascripts|images|fonts)/ |
+  \.(?:css|js|eot|svg|woff2?|ttf|png|jpg|jpeg|gif|webp|keep|txt|xml)\z |
+  \A/(?:404|merci)\.html\z |
+  \A/CNAME\z
+}x
