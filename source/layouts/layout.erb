@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <title><%= current_page.data.title || "COPAS - Coopérative de conseil" %></title>
+    <% if current_page.data.description %>
+    <meta name="description" content="<%= current_page.data.description %>">
+    <% end %>
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">

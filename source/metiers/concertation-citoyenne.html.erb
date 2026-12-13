@@ -1,0 +1,92 @@
+---
+title: COPAS - Concertation citoyenne et participation en ligne avec Decidim
+description: "COPAS accompagne collectivités, bailleurs sociaux et associations dans leurs démarches de concertation citoyenne : budgets participatifs, consultations en ligne et en présentiel, plateforme Decidim, animation et analyse des contributions."
+---
+<%= partial "layouts/navbar2" %>
+<div class="ground">
+  <div class="container">
+    <div class="ground-content">
+
+      <h1>CONCERTATION CITOYENNE ET PARTICIPATION EN LIGNE</h1>
+
+      <p>
+        Associer les habitants aux décisions qui les concernent renforce la <strong>légitimité</strong> et la <strong>pertinence</strong> des projets publics. Encore faut-il que la participation soit accessible à tous, transparente dans son déroulement et réellement prise en compte. COPAS conçoit et anime des <strong>démarches de concertation citoyenne</strong> qui combinent <strong>outils numériques</strong> et <strong>présence sur le terrain</strong>, pour toucher aussi bien les habitants connectés que ceux qui ne participent jamais en ligne.
+      </p>
+
+      <h2>NOS DÉMARCHES DE PARTICIPATION</h2>
+      <ul>
+        <li><strong>Budgets participatifs</strong> : appel à projets, accompagnement des porteurs, étude de faisabilité, vote et suivi des réalisations, pour des collectivités comme pour des bailleurs sociaux auprès de leurs locataires</li>
+        <li><strong>Consultations en ligne</strong> sur un projet urbain, un espace naturel, un équipement ou une politique publique, y compris dans des démarches <strong>transfrontalières et multilingues</strong></li>
+        <li><strong>Concertations multi-acteurs</strong> associant habitants, élus, professionnels et partenaires</li>
+        <li><strong>Consultation de salariés ou d'adhérents</strong> au sein d'une institution ou d'une association</li>
+      </ul>
+
+      <h2>NOTRE ACCOMPAGNEMENT, DE LA CONCEPTION À LA RESTITUTION</h2>
+      <ul>
+        <li><strong>Conception de la démarche</strong> : objectifs, publics, calendrier, règles du jeu et modalités de prise en compte des contributions</li>
+        <li><strong>Mise en place de la plateforme</strong> : hébergement, paramétrage, maintenance</li>
+        <li><strong>Mobilisation et animation</strong> : réunions de présentation, ateliers créatifs, permanences et temps d'« aller-vers », animation du vote</li>
+        <li><strong>Modération</strong> des contributions et réponse aux participants</li>
+        <li><strong>Analyse des contributions</strong> et <strong>restitution</strong> : synthèse par thème ou par site, rapport, supports accessibles pour les élus et le public</li>
+      </ul>
+
+      <h2>LA PLATEFORME OPEN SOURCE DECIDIM</h2>
+
+      <p>
+        Nous travaillons avec <a href="https://decidim.org/" target="_blank" rel="noopener">Decidim</a>, la plateforme open source de participation citoyenne utilisée par de nombreuses villes et institutions en Europe. Libre, transparente et respectueuse des données personnelles, elle permet de mener des budgets participatifs, des consultations et des concertations à grande échelle.
+      </p>
+
+      <div class="row decidim-row">
+        <div class="col-xs-12 col-md-6 decidim-text">
+          <p>
+            Budget participatif, consultation sur un projet urbain, plan stratégique de territoire… Decidim offre un cadre <strong>transparent et outillé</strong> pour organiser la participation citoyenne à grande échelle.
+          </p>
+          <p>
+            Nous conjuguons <strong>présence sur le terrain</strong> — réunions de présentation, ateliers créatifs, animation pour le vote — et <strong>présence numérique</strong> — transparence du processus — pour favoriser la compréhension de tous et garantir la participation.
+          </p>
+
+          <div style="margin-top: 25px;">
+            <div class="decidim-feature">
+              <div class="decidim-feature-icon"><i class="fa-solid fa-comments"></i></div>
+              <span><strong>Concertations</strong> — Recueillez les avis, organisez le débat et restituez les résultats.</span>
+            </div>
+            <div class="decidim-feature">
+              <div class="decidim-feature-icon"><i class="fa-solid fa-coins"></i></div>
+              <span><strong>Budgets participatifs</strong> — Permettez aux citoyens de proposer et voter pour des projets.</span>
+            </div>
+            <div class="decidim-feature">
+              <div class="decidim-feature-icon"><i class="fa-solid fa-people-group"></i></div>
+              <span><strong>Assemblées</strong> — Structurez les instances de gouvernance participative.</span>
+            </div>
+            <div class="decidim-feature">
+              <div class="decidim-feature-icon"><i class="fa-solid fa-pen-to-square"></i></div>
+              <span><strong>Pétitions & propositions</strong> — Offrez un espace d'initiative citoyenne.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xs-12 col-md-6">
+          <div class="decidim-visual">
+            <%= image_tag "decidim.png", alt: "Plateforme Decidim", style: "max-height: 500px; object-fit: cover; object-position: top;" %>
+        </div>
+      </div>
+
+
+      <p style="margin-top: 20px;">
+        Découvrez aussi nos interventions sur le terrain des <%= link_to "démarches participatives", "/terrains/demarches-participatives.html" %>.
+      </p>
+
+      <div class="cta-contact">
+        <a href="/contact.html"><i class="fa-solid fa-envelope"></i>&nbsp; Nous contacter</a>
+      </div>
+
+      <p class="text-center" style="margin-top: 20px;">
+        <%= link_to "Voir aussi : l'observatoire social Copas data →", "/metiers/observatoire-social-copas-data.html" %>
+      </p>
+
+    </div>
+  </div>
+  <div class="references">
+    <%= partial "layouts/cv-card", :locals => { name: data.refcards.numerique.select { |c| c.client =~ /Eurométropole/ || [c.title, c.description].join(" ") =~ /DECIDIM|budget participatif/i } } %>
+  </div>
+</div>
