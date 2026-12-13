@@ -1889,3 +1889,129 @@ html,
 body {
   overflow-x: clip; /* coupe ce qui dépasse sans créer de barre de défilement horizontale */
 }
+
+/* ===== BANDEAU COPAS DATA (page d'accueil) ===== */
+.cd-band {
+  background: #F4F4F4;
+  border-bottom: 1px solid #E5E5E5;
+  padding: 60px 0;
+}
+
+.cd-band-grid {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.cd-band-main {
+  flex: 1 1 60%;
+  text-align: left;
+}
+
+.cd-band-logo img {
+  height: 56px;
+  width: auto;
+  margin-bottom: 18px;
+}
+
+.cd-band h2 {
+  font-size: 28px;
+  font-weight: 900;
+  color: #1A1A1A;
+  margin: 0 0 14px;
+  line-height: 1.2;
+}
+
+.cd-band p {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.7;
+  color: #555;
+  max-width: 620px;
+  margin-bottom: 24px;
+}
+
+.cd-band-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+}
+
+.cd-band-btn {
+  display: inline-block;
+  padding: 13px 22px;
+  background: #FFCF00;
+  color: #1A1A1A !important;
+  font-weight: 700;
+  text-decoration: none !important;
+  border-radius: 22px 0 0 0; /* coin arrondi en écho au logo COPAS */
+  transition: background .2s ease, color .2s ease;
+}
+
+.cd-band-btn:hover,
+.cd-band-btn:focus {
+  background: #1A1A1A;
+  color: #FFCF00 !important;
+}
+
+.cd-band-btn i { font-size: 13px; margin-left: 6px; }
+
+.cd-band-link {
+  color: #1A1A1A !important;
+  font-weight: 700;
+  text-decoration: none !important;
+  border-bottom: 2px solid #FFCF00;
+  padding-bottom: 2px;
+}
+
+.cd-band-link i { font-size: 13px; margin-left: 4px; transition: transform .2s ease; }
+.cd-band-link:hover i { transform: translateX(4px); }
+
+.cd-band-figures {
+  flex: 1 1 40%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-top: 3px solid #1A1A1A;
+}
+
+.cd-band-figures li {
+  padding: 18px 10px 16px 0;
+  border-bottom: 1px solid #DDD;
+}
+
+.cd-band-figures li.cd-wide {
+  grid-column: 1 / -1;
+}
+
+.cd-num {
+  display: block;
+  font-size: 34px;
+  font-weight: 900;
+  color: #1A1A1A;
+  line-height: 1;
+}
+
+.cd-label {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  color: #888;
+}
+
+@media (max-width: 991px) {
+  .cd-band-grid { flex-direction: column; align-items: stretch; gap: 35px; }
+}
+
+@media (max-width: 480px) {
+  .cd-band { padding: 45px 0; }
+  .cd-band h2 { font-size: 23px; }
+  .cd-num { font-size: 28px; }
+}
