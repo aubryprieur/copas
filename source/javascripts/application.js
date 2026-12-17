@@ -128,3 +128,87 @@ $(document).ready(function(){
     }
   });
 })();
+
+// Bandeau d'accueil "À la une" : 4 actualités visibles, défilement avec les flèches.
+// La liste glisse (translateY) dans une zone de hauteur fixe : la page ne bouge pas.
+$(function() {
+  var $list = $('.banner-news__list');
+  var $nav = $('.banner-news__nav');
+  var VISIBLE = 4;
+  var $items = $list.children('li');
+  var total = $items.length;
+
+  if (!$list.length || total <= VISIBLE) { $nav.hide(); return; }
+
+  var start = 0; // index de la première actualité affichée
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  $list.wrap('<div class="banner-news__viewport"></div>').addClass('is-ready');
+  var $viewport = $list.parent();
+  if (reduce) $list.css('transition', 'none');
+
+  // hauteur de la zone = la plus grande hauteur de 4 actualités consécutives
+  function setHeight() {
+    var max = 0;
+    for (var i = 0; i + VISIBLE <= total; i++) {
+      var top = $items.eq(i).position().top;
+      var last = $items.eq(i + VISIBLE - 1);
+      max = Math.max(max, last.position().top + last.outerHeight() - top);
+    }
+    $viewport.css('height', max);
+  }
+
+  function update() {
+    var offset = $items.eq(start).position().top - $items.eq(0).position().top;
+    $list.css('transform', 'translateY(' + (-offset) + 'px)');
+    $items.attr('aria-hidden', 'true').find('a').attr('tabindex', '-1');
+    $items.slice(start, start + VISIBLE).removeAttr('aria-hidden').find('a').removeAttr('tabindex');
+    var last = start + VISIBLE;
+    $nav.find('.banner-news__count').text((start + 1) + '–' + last + ' / ' + total);
+    $nav.find('.banner-news__btn--prev').prop('disabled', start === 0);
+    $nav.find('.banner-news__btn--next').prop('disabled', last >= total);
+  }
+
+  $nav.find('.banner-news__btn--next').on('click', function() {
+    if (start + VISIBLE < total) { start++; update(); }
+  });
+  $nav.find('.banner-news__btn--prev').on('click', function() {
+    if (start > 0) { start--; update(); }
+  });
+
+  function layout() { setHeight(); update(); }
+  layout();
+  $(window).on('resize', layout);
+  $(window).on('load', layout); // après chargement des polices
+});
+
+// Blocs "Références" (partial _cv-card) : 6 cartes puis bouton "Voir toutes",
+// apparition progressive au défilement
+$(function() {
+  var LIMIT = 6;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  $('.refs').each(function() {
+    var $block = $(this);
+    var $cards = $block.find('.ref-card');
+    var $btn = $block.find('.refs__btn');
+
+    $cards.slice(LIMIT).addClass('is-hidden');
+    $btn.on('click', function() {
+      $cards.removeClass('is-hidden');
+      $btn.parent().remove();
+    });
+
+    if (reduce || !('IntersectionObserver' in window)) return;
+    $block.addClass('js-anim');
+    var io = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) {
+        if (!e.isIntersecting) return;
+        var delay = ($cards.index(e.target) % 3) * 110;
+        setTimeout(function() { $(e.target).addClass('is-visible'); }, delay);
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.15 });
+    $cards.each(function() { io.observe(this); });
+  });
+});

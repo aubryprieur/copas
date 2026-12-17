@@ -33,6 +33,13 @@
             </li>
           <% end %>
         </ul>
+        <% if data.highlights.length > 4 %>
+          <div class="banner-news__nav" aria-label="Faire défiler les actualités">
+            <button type="button" class="banner-news__btn banner-news__btn--prev" aria-label="Actualité précédente"><i class="fa-solid fa-chevron-up" aria-hidden="true"></i></button>
+            <span class="banner-news__count" aria-live="polite"></span>
+            <button type="button" class="banner-news__btn banner-news__btn--next" aria-label="Actualité suivante"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          </div>
+        <% end %>
       </aside>
 
     </div>

@@ -1,24 +1,31 @@
-<div class=" container cv-card">
-  <h2 class="text-center">QUELQUES RÉFÉRENCES</h2>
-  <div class="row">
-    <% name.each do |card| %>
-      <div class="flip-card product col-xs-12 col-md-6 col-lg-4">
-        <div class="flip-card-inner">
-          <div class="flip-card-front">
-            <img src="<%= card.picture %>" alt="<%= card.client %>" class="product-image hidden-xs">
-            <div>
-              <h3><%= card.client %></h3>
-              <p><%= card.title %></p>
-            </div>
-          </div>
-        </div>
-      </div>
-    <% end %>
+<%# Bloc références (pages terrains, métiers et consultants)
+    locals : name (liste de cartes), eyebrow, heading, heading_mark (optionnels) %>
+<% eyebrow_text = defined?(eyebrow) && eyebrow ? eyebrow : "Quelques références" %>
+<% heading_text = defined?(heading) && heading ? heading : "Ils nous ont fait" %>
+<% mark_text = defined?(heading_mark) && heading_mark ? heading_mark : "confiance" %>
+<section class="container refs">
+  <div class="refs__head">
+    <div>
+      <p class="refs__eyebrow"><%= eyebrow_text %></p>
+      <h2 class="refs__title"><%= heading_text %> <span class="refs__mark"><%= mark_text %></span></h2>
+    </div>
+    <span class="refs__count"><%= name.length %> référence<%= name.length > 1 ? "s" : "" %></span>
   </div>
-</div>
-
-
-
-
-
-
+  <ul class="refs__grid">
+    <% name.each_with_index do |card, i| %>
+      <li class="ref-card">
+        <div class="ref-card__logo"><img src="<%= card.picture %>" alt="<%= card.client %>" loading="lazy"></div>
+        <div class="ref-card__body">
+          <span class="ref-card__num"><%= format('%02d', i + 1) %></span>
+          <h3 class="ref-card__client"><%= card.client %></h3>
+          <p class="ref-card__title"><%= card.title %></p>
+        </div>
+      </li>
+    <% end %>
+  </ul>
+  <% if name.length > 6 %>
+    <div class="refs__more">
+      <button type="button" class="refs__btn">Voir toutes les références (<%= name.length %>)</button>
+    </div>
+  <% end %>
+</section>
