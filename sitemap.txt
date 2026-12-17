@@ -1,5 +1,7 @@
-https://www.copas.coop/team/said-bechrouri.html
 https://www.copas.coop/mentions-legales.html
+https://www.copas.coop/documents/politique-ville/COPAS_Plaquette_Politique_Ville.pdf
+https://www.copas.coop/documents/abs/COPAS_Plaquette_ABS.pdf
+https://www.copas.coop/documents/cite-educative/COPAS_Plaquette_Cite_Educative.pdf
 https://www.copas.coop/about.html
 https://www.copas.coop/contact.html
 https://www.copas.coop/metiers/formations/lutte-contre-les-discriminations.html
@@ -18,16 +20,16 @@ https://www.copas.coop/terrains/politique-de-la-ville.html
 https://www.copas.coop/terrains/dev-social-politique-ville.html
 https://www.copas.coop/terrains/action-sociale-medico-sociale.html
 https://www.copas.coop/terrains/lutte-discriminations-inegalites.html
+https://www.copas.coop/terrains/cite-educative.html
 https://www.copas.coop/terrains/service-public-petite-enfance.html
 https://www.copas.coop/terrains/economie-sociale-solidaire.html
 https://www.copas.coop/terrains/politique-educative.html
 https://www.copas.coop/terrains/demarches-participatives.html
 https://www.copas.coop/terrains/analyse-besoins-sociaux.html
 https://www.copas.coop/
+https://www.copas.coop/team/said-bechrouri.html
 https://www.copas.coop/team/dalila-bahmed.html
 https://www.copas.coop/team/samuel-thyrion.html
 https://www.copas.coop/team/aubry-prieur.html
 https://www.copas.coop/documents/formations/COPAS_Plaquette_Formation_Evaluation_HAS.pdf
-https://www.copas.coop/documents/politique-ville/COPAS_Plaquette_Politique_Ville.pdf
-https://www.copas.coop/documents/abs/COPAS_Plaquette_ABS.pdf
 
