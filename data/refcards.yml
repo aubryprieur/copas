@@ -568,3 +568,13 @@ petiteenfance:
   client: "Communes de Quiévrechain et Crespin"
   title: "Diagnostic et accompagnement à la création du service public de la petite enfance"
   description: ""
+
+abs:
+- picture: "/images/references/logo-libercourt.svg"
+  client: "CCAS de Libercourt"
+  title: "Analyse des besoins sociaux"
+  description: ""
+- picture: "/images/references/logo-sailly-lez-lannoy.svg"
+  client: "CCAS de Sailly-lez-Lannoy"
+  title: "Analyse des besoins sociaux"
+  description: ""
