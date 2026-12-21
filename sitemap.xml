@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.copas.coop/team/said-bechrouri.html</loc>
+  </url>
+  <url>
     <loc>https://www.copas.coop/mentions-legales.html</loc>
   </url>
   <url>
-    <loc>https://www.copas.coop/documents/politique-ville/COPAS_Plaquette_Politique_Ville.pdf</loc>
+    <loc>https://www.copas.coop/documents/sppe/COPAS_Plaquette_SPPE.pdf</loc>
   </url>
   <url>
     <loc>https://www.copas.coop/documents/abs/COPAS_Plaquette_ABS.pdf</loc>
@@ -88,9 +91,6 @@
     <loc>https://www.copas.coop/</loc>
   </url>
   <url>
-    <loc>https://www.copas.coop/team/said-bechrouri.html</loc>
-  </url>
-  <url>
     <loc>https://www.copas.coop/team/dalila-bahmed.html</loc>
   </url>
   <url>
@@ -101,5 +101,8 @@
   </url>
   <url>
     <loc>https://www.copas.coop/documents/formations/COPAS_Plaquette_Formation_Evaluation_HAS.pdf</loc>
+  </url>
+  <url>
+    <loc>https://www.copas.coop/documents/politique-ville/COPAS_Plaquette_Politique_Ville.pdf</loc>
   </url>
 </urlset>
