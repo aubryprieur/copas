@@ -558,3 +558,13 @@ citeeducative:
   client: "DRJSCS | Rectorats Aix-Marseille et Nice"
   title: "Évaluation des actions de réussite scolaire et éducative dans les quartiers prioritaires en PACA"
   description: ""
+
+petiteenfance:
+- picture: "https://res.cloudinary.com/copas/image/upload/v1736348625/Logos%20clients/Est-Somme.jpg"
+  client: "Communauté de communes Est-Somme"
+  title: "Diagnostic Petite enfance - Parentalité"
+  description: ""
+- picture: "https://res.cloudinary.com/copas/image/upload/v1736348624/Logos%20clients/Quievrechain.png"
+  client: "Communes de Quiévrechain et Crespin"
+  title: "Diagnostic et accompagnement à la création du service public de la petite enfance"
+  description: ""
